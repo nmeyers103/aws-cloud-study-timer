@@ -23,7 +23,7 @@ A containerized web application built with Python (Flask) and hosted on AWS that
 
 ## 3. Architecture Diagram & Explanation
 
-![Architecture Diagram](docs/architecture.png)
+![Architecture Diagram](docs/architecture.jpg)
 
 1. **User Traffic:** Users access the web interface over HTTP (`port 8080`), protected by an AWS VPC Security Group that restricts inbound access strictly to port `8080`.
 2. **Application Tier (Amazon ECS Fargate):** Runs the containerized Flask web app (`gunicorn` WSGI server) and serves both the frontend UI (`/`) and REST API endpoints (`/api/sessions`, `/health`).
