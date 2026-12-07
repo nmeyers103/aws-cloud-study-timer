@@ -1,4 +1,4 @@
-name: Test, Scan, Build & Deploy to AWS
+name: Test, Scan, Build & Deploy App to AWS
 
 on:
   push:
